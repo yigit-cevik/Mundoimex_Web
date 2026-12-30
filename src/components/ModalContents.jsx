@@ -209,3 +209,21 @@ export function ContactList({ inverse = false }) {
     </ul>
   );
 }
+
+export function SocialLinks({ inverse = false }) {
+  return (
+    <ul className={`slinks ${inverse ? 'slinks--inverse' : ''}`} aria-label="Sosyal medya hesapları">
+      {company.socials.map((s) => (
+        <li key={s.platform}>
+          <a href={s.href} target="_blank" rel="noopener noreferrer">
+            <Icon name={s.platform} size={18} />
+            <span>
+              <span className="slinks__k">{s.label}</span>
+              <span className="slinks__name">{s.handle}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}

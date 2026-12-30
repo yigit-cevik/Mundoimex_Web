@@ -3,7 +3,7 @@ import { company } from '../data/content.js';
 
 /*
  * Telefonun son dört hanesi (4639) tuş takımında İ-M-E-X'e denk gelir.
- * Kartvizitteki gibi bu hanelerin üstünde logodaki "iMEX" harfleri durur.
+ * Kartvizitteki gibi bu hanelerin altında logodaki "iMEX" harfleri durur.
  * Harfler resmi logo vektöründen kırpılır (viewBox yalnızca iMEX bölgesini gösterir).
  */
 const W = WORDMARK_PATHS.mundoimex;
@@ -22,7 +22,7 @@ export const phoneHref = `tel:${company.phone.replace(/\s/g, '')}`;
 
 /**
  * Telefon numarasını iMEX işaretiyle yazar.
- * `float`: işaret satır yüksekliğini büyütmeden hanelerin üstüne taşar (buton içinde kullanılır).
+ * `float`: işaret satır yüksekliğini büyütmeden hanelerin altına taşar (buton içinde kullanılır).
  */
 export function PhoneNumber({ float = false }) {
   const parts = company.phone.split(' ');
@@ -31,8 +31,8 @@ export function PhoneNumber({ float = false }) {
     <span className="phone-num">
       {parts.join(' ')}{' '}
       <span className={`imex-num ${float ? 'imex-num--float' : ''}`}>
-        <ImexMark />
         {last}
+        <ImexMark />
       </span>
     </span>
   );

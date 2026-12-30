@@ -24,6 +24,8 @@ const paths = {
   route: <><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="6" r="2.5" /><path d="M8.5 18H16a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h7.5" /></>,
   barrier: <><path d="M4 21V9M4 11h17v4H4" /><path d="M8 11l-3 4M13 11l-4 4M18 11l-4 4M21 13l-2 2" /><circle cx="4" cy="6.5" r="2" /></>,
   network: <><circle cx="12" cy="5" r="2.5" /><circle cx="5" cy="19" r="2.5" /><circle cx="19" cy="19" r="2.5" /><circle cx="12" cy="13" r="2" /><path d="M12 7.5V11M10.4 14.3L6.8 17.4M13.6 14.3l3.6 3.1" /></>,
+  instagram: <><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" /></>,
+  linkedin: <><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 0 1 5 0v3" /></>,
 };
 
 export function Icon({ name, size = 22, className = '' }) {

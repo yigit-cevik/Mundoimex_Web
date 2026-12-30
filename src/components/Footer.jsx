@@ -1,5 +1,5 @@
 import { Wordmark } from './Logo.jsx';
-import { ContactList } from './ModalContents.jsx';
+import { ContactList, SocialLinks } from './ModalContents.jsx';
 import { useModal } from './Modal.jsx';
 import { company, nav } from '../data/content.js';
 
@@ -17,6 +17,7 @@ export function Footer() {
         <div>
           <h2 className="footer__h">İletişim</h2>
           <ContactList inverse />
+          <SocialLinks inverse />
         </div>
 
         <div>

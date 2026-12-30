@@ -25,6 +25,20 @@ export const company = {
     'https://www.google.com/maps?q=EGS+Business+Park+Yeşilköy+Mah.+Atatürk+Cad.+No:12+Bakırköy+İstanbul&hl=tr&z=16&output=embed',
   mapUrl:
     'https://www.google.com/maps/search/?api=1&query=EGS+Business+Park+Yeşilköy+Mah.+Atatürk+Cad.+No:12+Bakırköy+İstanbul',
+  socials: [
+    {
+      platform: 'linkedin',
+      label: 'LinkedIn',
+      handle: 'Mundoimex Global Lojistik',
+      href: 'https://www.linkedin.com/company/mundoimex-global-lojistik/home/',
+    },
+    {
+      platform: 'instagram',
+      label: 'Instagram',
+      handle: '@mundoimex',
+      href: 'https://www.instagram.com/mundoimex/',
+    },
+  ],
 };
 
 export const nav = [
@@ -45,7 +59,7 @@ export const hero = {
   eyebrow: 'Global Lojistik – Dış Ticaret – Gümrük Danışmanlığı',
   title: 'Lojistik ve gümrükte, tam zamanında.',
   text: 'Yükünüz için konuşalım',
-  hint: 'Uzman ekibimiz bir telefon uzağınızda',
+  hint: 'Bir telefon uzağınızda',
 };
 
 /* ---------- Hakkımızda (ayrı sayfa) ---------- */
@@ -296,6 +310,10 @@ export const tesvik = {
     },
   ],
   cta: 'Yatırımınız için uygun teşvikleri birlikte değerlendirelim.',
+  pdf: {
+    label: 'Teşvik & DİİB Rehberi (PDF)',
+    path: 'docs/mundoimex-tesvik-rehberi.pdf',
+  },
 };
 
 /* ---------- Lojistik çözümleri ---------- */

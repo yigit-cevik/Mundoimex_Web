@@ -29,9 +29,6 @@ export function Hero() {
           </Reveal>
           <Reveal as="p" i={2} className="hero__hint">
             {hero.hint}
-            <svg className="hero__hint-arrow" viewBox="0 0 28 28" aria-hidden="true">
-              <path d="M3 6c10 0 16 5 16 15M13.5 16.5l5.5 5.5 5.5-5.5" />
-            </svg>
           </Reveal>
           <Reveal i={3} className="hero__actions">
             <button className="btn btn--primary" onClick={() => open('teklif')}>

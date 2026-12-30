@@ -1,5 +1,6 @@
 node_modules
 dist
+mundoimex-web-transfer
 .claude
 .taste-skill
 *.log

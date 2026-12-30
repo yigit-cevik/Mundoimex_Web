@@ -101,10 +101,23 @@ function CardTab({ data }) {
       </ul>
       <div className="askiya__cta">
         <p>{data.cta}</p>
-        <button className="btn btn--primary" onClick={() => open('teklif')}>
-          Bilgi ve teklif alın
-          <Icon name="arrowRight" size={18} />
-        </button>
+        <div className="askiya__actions">
+          {data.pdf && (
+            <a
+              className="btn btn--ghost"
+              href={`${import.meta.env.BASE_URL}${data.pdf.path}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Icon name="file" size={18} />
+              {data.pdf.label}
+            </a>
+          )}
+          <button className="btn btn--primary" onClick={() => open('teklif')}>
+            Bilgi ve teklif alın
+            <Icon name="arrowRight" size={18} />
+          </button>
+        </div>
       </div>
     </div>
   );
