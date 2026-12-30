@@ -59,7 +59,6 @@ export const hero = {
   eyebrow: 'Global Lojistik – Dış Ticaret – Gümrük Danışmanlığı',
   title: 'Lojistik ve gümrükte, tam zamanında.',
   text: 'Yükünüz için konuşalım',
-  hint: 'Bir telefon uzağınızda',
 };
 
 /* ---------- Hakkımızda (ayrı sayfa) ---------- */

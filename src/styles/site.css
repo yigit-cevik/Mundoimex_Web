@@ -571,38 +571,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
-  margin-top: 36px;
-}
-/* "Yükünüz için konuşalım" altında numarayı işaret eden kısa satır */
-.hero__hint {
-  display: flex;
-  align-items: flex-start;
-  gap: 6px;
-  margin-top: 10px;
-  font-size: 1.0625rem;
-  font-weight: 550;
-  color: var(--ink-inverse-2);
-}
-.hero__hint-arrow {
-  flex: none;
-  width: 30px;
-  height: 30px;
-  margin-top: 8px;
-  fill: none;
-  stroke: var(--turkuaz);
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.hero__hint + .hero__actions {
-  margin-top: 18px;
-}
-/* Telefonda butonlar alt alta dizilir; ok telefonu değil teklif butonunu göstereceği için gizlenir. */
-@media (max-width: 479px) {
-  .hero__hint-arrow {
-    display: none;
-  }
+  gap: 8px;
+  margin-top: 20px;
 }
 .hero__actions .btn {
   min-height: 54px;

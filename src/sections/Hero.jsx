@@ -27,9 +27,6 @@ export function Hero() {
           <Reveal as="p" i={2} className="hero__sub">
             {hero.text}
           </Reveal>
-          <Reveal as="p" i={2} className="hero__hint">
-            {hero.hint}
-          </Reveal>
           <Reveal i={3} className="hero__actions">
             <button className="btn btn--primary" onClick={() => open('teklif')}>
               Teklif formu
